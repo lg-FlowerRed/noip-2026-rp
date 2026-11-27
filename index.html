@@ -83,6 +83,8 @@
     .foot p { margin: 0; }
     .foot .foot-meta { margin-inline-start: auto; text-align: right; }
     .foot-credit { display: block; margin-top: 4px; }
+    .foot-visits { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 4px; }
+    .foot-visits img { display: block; max-width: min(130px, 100%); max-height: 20px; object-fit: contain; }
     .foot-glyph { margin-right: 5px; color: #5c40a0; font-family: var(--mono); }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
     .toast { position: fixed; z-index: 2; right: max(16px, calc((100vw - 1120px) / 2)); bottom: 20px; padding: 9px 15px; border-radius: 8px; background: var(--ink); color: white; font-size: 14px; box-shadow: 0 4px 16px #21174326; }
@@ -213,7 +215,10 @@
     <noscript><p>开启 JavaScript 后即可攒 RP、换一句或复制祝福。</p></noscript>
   </main>
   <footer class="shell foot">
-    <p><span class="foot-glyph" aria-hidden="true">//</span>给每一位走进考场的 OIer</p>
+    <p>
+      <span class="foot-glyph" aria-hidden="true">//</span>给每一位走进考场的 OIer
+      <span class="foot-visits">访问量 <img src="https://w.saobby.com/w/x3safy5a" alt="累计访问次数" referrerpolicy="no-referrer" decoding="async"></span>
+    </p>
     <p class="foot-meta">非官方应援 · RP 是祝福，不是分数<span class="foot-credit">由 GPT 6.2 Sol 生成</span></p>
   </footer>
   <div class="sr-only" id="copy-status" role="status"></div>
