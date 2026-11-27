@@ -81,6 +81,8 @@
     .wish-button svg { width: 15px; height: 15px; flex: none; }
     .foot { display: flex; justify-content: space-between; flex-wrap: wrap; column-gap: 16px; row-gap: 5px; margin-top: 22px; padding-bottom: 24px; color: var(--muted); font-size: 12px; }
     .foot p { margin: 0; }
+    .foot .foot-meta { margin-inline-start: auto; text-align: right; }
+    .foot-credit { display: block; margin-top: 4px; }
     .foot-glyph { margin-right: 5px; color: #5c40a0; font-family: var(--mono); }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
     .toast { position: fixed; z-index: 2; right: max(16px, calc((100vw - 1120px) / 2)); bottom: 20px; padding: 9px 15px; border-radius: 8px; background: var(--ink); color: white; font-size: 14px; box-shadow: 0 4px 16px #21174326; }
@@ -212,7 +214,7 @@
   </main>
   <footer class="shell foot">
     <p><span class="foot-glyph" aria-hidden="true">//</span>给每一位走进考场的 OIer</p>
-    <p>非官方应援 · RP 是祝福，不是分数</p>
+    <p class="foot-meta">非官方应援 · RP 是祝福，不是分数<span class="foot-credit">由 GPT 6.2 Sol 生成</span></p>
   </footer>
   <div class="sr-only" id="copy-status" role="status"></div>
   <div class="toast" id="toast" aria-hidden="true" hidden>祝福已复制</div>
